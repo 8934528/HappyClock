@@ -31,7 +31,7 @@ cd backend
 2. Create and activate a virtual environment (Windows PowerShell):
 
 ```powershell
-python -m venv --without-pip venv
+python -m venv venv
 source venv/Scripts/activate
 ```
 
