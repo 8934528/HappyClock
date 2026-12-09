@@ -12,6 +12,16 @@ A digital clock with three cascading digit columns for hours, minutes, and secon
 ![Bootstrap 5](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Bootstrap Icons](https://img.shields.io/badge/Bootstrap_Icons-1.11-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
+## Screenshots
+
+### Light Theme
+
+![HappyClock Light Theme](frontend/assets/Screenshot_Light_Theme.png)
+
+### Dark Theme
+
+![HappyClock Dark Theme](frontend/assets/Screenshot_Dark_Theme.png)
+
 ## Features
 
 - Three-column cascading display for hours, minutes, and seconds
@@ -24,29 +34,30 @@ A digital clock with three cascading digit columns for hours, minutes, and secon
 
 1. Move into the `backend` folder:
 
-```powershell
+```bash
 cd backend
 ```
 
-2. Create and activate a virtual environment (Windows PowerShell):
+2. Create and activate a virtual environment:
 
-```powershell
+```bash
 python -m venv venv
 source venv/Scripts/activate
 ```
 
 3. Install backend dependencies:
 
+```bash
 pip install -r requirements.txt
 ```
 
 4. Run the server:
 
-```powershell
+```bash
 python app.py
 ```
 
-5. Open `http://localhost:5000` in your browser.
+5. Open `http://localhost:5000` in your browser
 
 ## API Endpoints
 
