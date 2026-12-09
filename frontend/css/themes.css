@@ -1,0 +1,31 @@
+:root,
+body.theme-light {
+    --clock-primary: #2563eb;
+    --clock-secondary: #0284c7;
+    --clock-bg: #f1f5f9;
+    --clock-panel: #ffffff;
+    --clock-surface: #e2e8f0;
+    --clock-text: #0f172a;
+    --clock-muted: #64748b;
+    --clock-border: #cbd5e1;
+    --clock-digit-muted: rgba(15, 23, 42, 0.28);
+    --clock-digit-near: rgba(15, 23, 42, 0.55);
+    --clock-active-bg: rgba(37, 99, 235, 0.12);
+    --clock-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    --animation-speed: 0.35s;
+}
+
+body.theme-dark {
+    --clock-primary: #38bdf8;
+    --clock-secondary: #60a5fa;
+    --clock-bg: #0f172a;
+    --clock-panel: #1e293b;
+    --clock-surface: #0b1120;
+    --clock-text: #f1f5f9;
+    --clock-muted: #94a3b8;
+    --clock-border: #334155;
+    --clock-digit-muted: rgba(241, 245, 249, 0.25);
+    --clock-digit-near: rgba(241, 245, 249, 0.55);
+    --clock-active-bg: rgba(56, 189, 248, 0.14);
+    --clock-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}

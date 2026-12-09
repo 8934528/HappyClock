@@ -1,0 +1,29 @@
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# virtual environments
+venv/
+.venv/
+env/
+
+# environment variables
+.env
+.env.local
+
+# ide and editors
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# os files
+.DS_Store
+Thumbs.db
+
+# logs
+*.log

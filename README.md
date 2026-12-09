@@ -1,67 +1,63 @@
 # Happy Clock
 
-A joyful digital clock with cascading digit columns showing hours, minutes, and seconds in real-time.
+A digital clock with three cascading digit columns for hours, minutes, and seconds
 
----
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3.0-000000?style=for-the-badge&logo=flask&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap 5](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Bootstrap Icons](https://img.shields.io/badge/Bootstrap_Icons-1.11-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ## Features
 
-- **Three-Column Design**: Hours, Minutes, and Seconds each in their own column
-- **Cascading Digits**: Smooth animations as digits move up and down
-- **Multiple Themes**: Three colorful themes (Cyber, Matrix, Neon)
-- **Settings Modal**: Accessible via gear icon in header
-- **Responsive Design**: Works on all screen sizes
-- **Full API Backend**: Comprehensive backend with additional features
+- Three-column cascading display for hours, minutes, and seconds
+- Light theme (default) and dark theme
+- 24-hour and 12-hour time formats
+- Adjustable animation speed and fullscreen mode
+- Flask API backend with local time fallback
 
-## Installation
+## Setup
 
-1. Clone the repository:
+1. Move into the `backend` folder:
 
-    ```bash
-    git clone <repository-url>
-    cd HappyClock
+```powershell
+cd backend
+```
 
-2. Install backend dependencies:
+2. Create and activate a virtual environment (Windows PowerShell):
 
-    ```bash
-    cd backend
-    pip install -r requirements.txt
+```powershell
+python -m venv --without-pip venv
+source venv/Scripts/activate
+```
 
-3. Run the application:
+3. Install backend dependencies:
 
-    ```bash
-    python app.py
+pip install -r requirements.txt
+```
 
-4. Open the browser and navigate to:
+4. Run the server:
 
-    ```bash
-    http://localhost:5000
+```powershell
+python app.py
+```
 
-## Usage
+5. Open `http://localhost:5000` in your browser.
 
-## Project Structure
+## API Endpoints
 
-      Clock/
-        │
-        ├── backend/
-        │   ├── app.py
-        │   └── requirements.txt
-        │
-        ├── frontend/
-        │   ├── assets/
-        │   ├── index.html
-        │   ├── style.css
-        │   └── script.js
-        │
-        └── README.md
+- `GET /api/time` - Current server time and date
+- `GET /api/themes` - Available light and dark themes
+- `GET /api/theme/<name>` - Colors for a specific theme
+- `GET /api/version` - App version and description
 
-## Backend API
-- **/api/time** - Get current time data
-- **/api/themes** - Get available themes
-- **/api/theme/<name>** - Get specific theme
-- **/api/version** - Get version information
+## Keyboard Shortcuts
 
-## How It Works
--- Happy Clock features three cascading digit columns that display hours, minutes, and seconds in real-time. Each column contains two stacks of digits (tens and ones) that smoothly transition as time progresses, creating a beautiful waterfall effect.
-
----
+- `T` - Toggle light and dark theme
+- `F` - Toggle fullscreen
+- `R` - Refresh time
+- `Space` - Toggle animations

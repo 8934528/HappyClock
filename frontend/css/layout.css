@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--clock-bg);
+    color: var(--clock-text);
+    min-height: 100vh;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.clock-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.clock-header {
+    background-color: var(--clock-panel);
+    border-bottom: 1px solid var(--clock-border);
+    padding: 0.45rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.current-time {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--clock-primary);
+    line-height: 1.2;
+}
+
+.current-date {
+    font-size: 0.78rem;
+    color: var(--clock-muted);
+}
+
+.clock-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.clock-footer {
+    background-color: var(--clock-panel);
+    border-top: 1px solid var(--clock-border);
+    padding: 0.4rem 0;
+}
+
+.footer-version {
+    font-size: 0.78rem;
+    color: var(--clock-muted);
+}
+
+.btn-icon {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-outline-clock {
+    border-color: var(--clock-border);
+    color: var(--clock-text);
+    background-color: transparent;
+}
+
+.btn-outline-clock:hover,
+.btn-outline-clock:focus {
+    background-color: var(--clock-primary);
+    border-color: var(--clock-primary);
+    color: #ffffff;
+}
+
+.btn-clock {
+    background-color: var(--clock-primary);
+    border-color: var(--clock-primary);
+    color: #ffffff;
+}
+
+.btn-clock:hover,
+.btn-clock:focus {
+    background-color: var(--clock-secondary);
+    border-color: var(--clock-secondary);
+    color: #ffffff;
+}

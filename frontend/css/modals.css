@@ -1,0 +1,119 @@
+.modal-content {
+    background-color: var(--clock-panel);
+    border: 1px solid var(--clock-border);
+    color: var(--clock-text);
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--clock-border);
+}
+
+.stat-item {
+    background-color: var(--clock-surface);
+    border: 1px solid var(--clock-border);
+    border-radius: 6px;
+    padding: 0.5rem 0.75rem;
+}
+
+.stat-item small {
+    color: var(--clock-muted);
+    font-size: 0.75rem;
+}
+
+.stat-item div {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.theme-btn-modal {
+    background-color: var(--clock-surface);
+    border: 1px solid var(--clock-border);
+    border-radius: 8px;
+    padding: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    text-align: left;
+    color: var(--clock-text);
+    transition: border-color 0.2s ease;
+}
+
+.theme-btn-modal:hover,
+.theme-btn-modal.active {
+    border-color: var(--clock-primary);
+}
+
+.theme-preview {
+    width: 44px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid var(--clock-border);
+    flex-shrink: 0;
+}
+
+.light-preview {
+    background: linear-gradient(135deg, #ffffff 50%, #2563eb 50%);
+}
+
+.dark-preview {
+    background: linear-gradient(135deg, #0f172a 50%, #38bdf8 50%);
+}
+
+.theme-info {
+    flex: 1;
+}
+
+.theme-info h6 {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.theme-info p {
+    font-size: 0.8rem;
+    color: var(--clock-muted);
+    margin: 0.15rem 0 0;
+}
+
+.theme-check {
+    font-size: 1.2rem;
+    color: var(--clock-primary);
+}
+
+.theme-btn-modal.active .theme-check i.bi-circle {
+    display: none;
+}
+
+.theme-btn-modal:not(.active) .theme-check i.bi-check-circle-fill {
+    display: none;
+}
+
+.shortcut-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.35rem 0;
+    border-bottom: 1px solid var(--clock-border);
+    font-size: 0.88rem;
+}
+
+.shortcut-row:last-child {
+    border-bottom: none;
+}
+
+.shortcut-key {
+    background-color: var(--clock-surface);
+    border: 1px solid var(--clock-border);
+    border-radius: 4px;
+    padding: 0.1rem 0.45rem;
+    font-family: 'Courier New', monospace;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.btn-check:checked + .btn-outline-clock {
+    background-color: var(--clock-primary);
+    border-color: var(--clock-primary);
+    color: #ffffff;
+}
