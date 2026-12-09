@@ -14,13 +14,9 @@ A digital clock with three cascading digit columns for hours, minutes, and secon
 
 ## Screenshots
 
-### Light Theme
-
-![HappyClock Light Theme](frontend/assets/Screenshot_Light_Theme.png)
-
-### Dark Theme
-
-![HappyClock Dark Theme](frontend/assets/Screenshot_Dark_Theme.png)
+| Light Theme | Dark Theme |
+|:---:|:---:|
+| ![HappyClock Light Theme](frontend/assets/Screenshot_Light_Theme.png) | ![HappyClock Dark Theme](frontend/assets/Screenshot_Dark_Theme.png) |
 
 ## Features
 
