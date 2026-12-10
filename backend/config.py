@@ -1,7 +1,9 @@
 import os
+from datetime import timedelta, timezone
 
 APP_VERSION = 'v2.25.12.29.14.20'
 DEFAULT_THEME = 'light'
+TIMEZONE = timezone(timedelta(hours=2), 'SAST')
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 FRONTEND_DIR = os.path.abspath(os.path.join(BASE_DIR, '..', 'frontend'))

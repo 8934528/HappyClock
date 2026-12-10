@@ -90,11 +90,13 @@ export class ClockDisplay {
 
     getLocalTimeData() {
         const now = new Date();
+        const sast = new Date(now.getTime() + 2 * 60 * 60 * 1000);
         return {
-            hours: now.getHours(),
-            minutes: now.getMinutes(),
-            seconds: now.getSeconds(),
+            hours: sast.getUTCHours(),
+            minutes: sast.getUTCMinutes(),
+            seconds: sast.getUTCSeconds(),
             date: now.toLocaleDateString('en-US', {
+                timeZone: 'Africa/Johannesburg',
                 weekday: 'long',
                 year: 'numeric',
                 month: 'long',
